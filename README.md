@@ -334,7 +334,429 @@ Some improvements that could be added in future versions:
 
 \- Automatic detection of appliance ON/OFF status.
 
-\- Support for more electrical appliances.
+\- Support for more electrical appliances.# ⚡ EcoWatt – Smart Electricity Waste Detection System
+
+
+
+\### A Java-Based Classroom Energy Monitoring and Waste Detection Application
+
+
+
+\\<p align="center">   \\\*\\\*Developed using Java | Java Swing | SQLite\\\*\\\* \\</p>
+
+
+
+\---
+
+
+
+\## 📌 1. About the Project
+
+
+
+\*\*EcoWatt\*\* is a Java-based desktop application developed to estimate electricity consumption and identify unnecessary electricity usage in classrooms.
+
+
+
+In educational institutions, lights and fans are sometimes left switched ON even when classrooms are unoccupied. This leads to unnecessary electricity consumption and increased electricity bills.
+
+
+
+EcoWatt provides a simple way to calculate energy usage, estimate electricity wastage and understand potential cost savings.
+
+
+
+\## 🎯 2. Objectives
+
+
+
+\- Calculate classroom electricity consumption.
+
+\- Identify possible electricity wastage.
+
+\- Estimate daily and monthly electricity bills.
+
+\- Compare energy consumption between classrooms.
+
+\- Maintain historical energy records.
+
+\- Generate classroom energy reports.
+
+
+
+\## ✨ 3. Key Features
+
+
+
+| Feature                  | Description                                                      |
+
+| :----------------------- | :--------------------------------------------------------------- |
+
+| \*\*Classroom Dashboard\*\*  | Enter classroom details and appliance information                |
+
+| \*\*Energy Calculation\*\*   | Calculate electricity consumption in kWh                         |
+
+| \*\*Waste Detection\*\*      | Identify possible wastage based on appliance and occupancy hours |
+
+| \*\*Bill Estimation\*\*      | Calculate estimated daily and monthly electricity costs          |
+
+| \*\*Potential Savings\*\*    | Estimate the cost that could be saved by reducing wastage        |
+
+| \*\*Analytics\*\*            | View energy consumption through graphical representations        |
+
+| \*\*History\*\*              | Access previously saved classroom records                        |
+
+| \*\*Classroom Comparison\*\* | Compare consumption across different classrooms                  |
+
+| \*\*Report Generation\*\*    | Generate an HTML report that can be printed or saved as PDF      |
+
+
+
+\## 🧮 4. Energy Calculation
+
+
+
+EcoWatt uses the following formula:
+
+
+
+\*\*Energy Consumption (kWh)\*\*
+
+
+
+`(Number of Appliances × Wattage × Operating Hours) / 1000`
+
+
+
+\### Appliance Power Assumptions
+
+
+
+| Appliance | Assumed Power |
+
+| :-------- | ------------: |
+
+| LED Light |          20 W |
+
+| Fan       |          60 W |
+
+
+
+\### Other Calculation Parameters
+
+
+
+| Parameter                    |       Value |
+
+| :--------------------------- | ----------: |
+
+| Electricity Tariff           | ₹8 per unit |
+
+| Monthly Calculation          |     30 days |
+
+| Waste Detection Grace Period |      1 hour |
+
+
+
+\*\*Estimated Electricity Bill\*\*
+
+
+
+`Energy Consumption × Electricity Tariff`
+
+
+
+\*Note: These are assumed values used for calculation and demonstration. Actual appliance ratings and electricity tariffs may differ.\*
+
+
+
+\## 🛠️ 5. Technology Stack
+
+
+
+| Component               | Technology Used |
+
+| :---------------------- | :-------------- |
+
+| Programming Language    | Java            |
+
+| Frontend                | Java Swing      |
+
+| Application Logic       | Core Java       |
+
+| Database                | SQLite          |
+
+| Database Connectivity   | JDBC            |
+
+| Development Environment | Eclipse IDE     |
+
+| Reports                 | HTML            |
+
+| Version Control         | Git \& GitHub    |
+
+
+
+\## 🏗️ 6. Application Modules
+
+
+
+| Module                  | Responsibility                          |
+
+| :---------------------- | :-------------------------------------- |
+
+| `Main.java`             | Starts the application                  |
+
+| `Dashboard.java`        | Main user interface                     |
+
+| `EnergyCalculator.java` | Calculates energy consumption           |
+
+| `WasteDetector.java`    | Identifies possible electricity wastage |
+
+| `AnalyticsFrame.java`   | Displays energy analytics               |
+
+| `HistoryFrame.java`     | Displays previously saved records       |
+
+| `ComparisonFrame.java`  | Compares classroom consumption          |
+
+| `DatabaseManager.java`  | Handles SQLite database operations      |
+
+| `ReportGenerator.java`  | Generates classroom energy reports      |
+
+
+
+\## 📂 7. Project Structure
+
+
+
+```text
+
+EcoWatt/
+
+│
+
+├── src/
+
+│   ├── module-info.java
+
+│   │
+
+│   └── ecowatt/
+
+│       ├── Main.java
+
+│       ├── Dashboard.java
+
+│       ├── EnergyCalculator.java
+
+│       ├── WasteDetector.java
+
+│       ├── AnalyticsFrame.java
+
+│       ├── HistoryFrame.java
+
+│       ├── ComparisonFrame.java
+
+│       ├── DatabaseManager.java
+
+│       ├── ReportGenerator.java
+
+│       └── vvce\_logo.jpg
+
+│
+
+├── .gitignore
+
+└── README.md
+
+```
+
+
+
+\## 💾 8. Database
+
+
+
+EcoWatt uses \*\*SQLite\*\* to store classroom energy analysis records.
+
+
+
+The database allows users to access previous records even after closing and reopening the application.
+
+
+
+These records are used by the \*\*History\*\* and \*\*Classroom Comparison\*\* modules.
+
+
+
+\## 🚀 9. How to Run the Project
+
+
+
+\### Prerequisites
+
+
+
+| Requirement     | Details            |
+
+| :-------------- | :----------------- |
+
+| Java            | JDK installed      |
+
+| IDE             | Eclipse IDE        |
+
+| Database Driver | SQLite JDBC Driver |
+
+
+
+\### Installation Steps
+
+
+
+\*\*1. Clone the repository\*\*
+
+
+
+```bash
+
+git clone https://github.com/sharanyashaiva/EcoWatt.git
+
+```
+
+
+
+\*\*2. Open Eclipse IDE.\*\*
+
+
+
+\*\*3. Import the project\*\*
+
+
+
+Go to:
+
+
+
+`File → Import → Existing Projects into Workspace`
+
+
+
+Select the cloned EcoWatt folder.
+
+
+
+\*\*4. Configure SQLite JDBC\*\*
+
+
+
+Add the SQLite JDBC driver to the project's Build Path if it is not already configured.
+
+
+
+\*\*5. Run the application\*\*
+
+
+
+Open `Main.java` and select \*\*Run As → Java Application\*\*.
+
+
+
+\## 🔗 10. Useful Links
+
+
+
+| Resource              | Link                                                                  |
+
+| :-------------------- | :-------------------------------------------------------------------- |
+
+| \*\*GitHub Repository\*\* | \[View EcoWatt Source Code](https://github.com/sharanyashaiva/EcoWatt) |
+
+| Java Documentation    | \[Oracle Java Docs](https://docs.oracle.com/en/java/)                  |
+
+| SQLite Documentation  | \[SQLite Docs](https://www.sqlite.org/docs.html)                       |
+
+| Eclipse IDE           | \[Download Eclipse](https://www.eclipse.org/downloads/)                |
+
+| SQLite JDBC Driver    | \[Xerial SQLite JDBC](https://github.com/xerial/sqlite-jdbc)           |
+
+
+
+\## 🔮 11. Future Enhancements
+
+
+
+\- Integration with IoT sensors for real-time electricity monitoring.
+
+\- Automatic detection of appliance ON/OFF status.
+
+\- Support for additional electrical appliances.
+
+\- Classroom-wise energy monitoring dashboards.
+
+\- Alerts for unnecessary electricity usage.
+
+
+
+\## 📚 12. Learning Outcomes
+
+
+
+Through this project, I gained practical experience in:
+
+
+
+\- Java programming and object-oriented concepts.
+
+\- Developing desktop applications using Java Swing.
+
+\- Database connectivity using JDBC and SQLite.
+
+\- Implementing calculations and business logic.
+
+\- Creating graphical analytics.
+
+\- Generating HTML reports.
+
+\- Using Git and GitHub for project management.
+
+
+
+\---
+
+
+
+\## 👩‍💻 Developed By
+
+
+
+| Detail         | Information                                        |
+
+| :------------- | :------------------------------------------------- |
+
+| \*\*Name\*\*       | Sharanya N.                                        |
+
+| \*\*Department\*\* | Computer Science and Engineering                   |
+
+| \*\*College\*\*    | Vidyavardhaka College of Engineering, Mysuru       |
+
+| \*\*Project\*\*    | EcoWatt – Smart Electricity Waste Detection System |
+
+
+
+\---
+
+
+
+\\<p align="center">
+
+\&#x20; \\\*\\\*EcoWatt – Making classroom electricity usage easier to understand, track and improve.\\\*\\\* ⚡
+
+\\</p>
+
+
+
+\*This project is currently a software-based simulation. Energy consumption is calculated using manually entered appliance and classroom occupancy details; physical sensors are not integrated in the current version.\*
+
+
 
 \- Classroom-wise energy usage dashboards.
 
