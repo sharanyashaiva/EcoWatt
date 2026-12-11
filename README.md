@@ -1,4 +1,4 @@
-#⚡ EcoWatt – Smart Electricity Waste Detection System
+⚡ EcoWatt – Smart Electricity Waste Detection System
 
 A Java-based desktop application developed to estimate classroom electricity consumption, identify unnecessary energy usage and calculate potential electricity savings.
 
