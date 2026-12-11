@@ -6,7 +6,8 @@ public class WasteDetector {
     public static final double GRACE_PERIOD_HOURS = 1.0;
 
     public static double calculateWastedEnergy(
-            int lights, int fans,
+            int lights,
+            int fans,
             double applianceOnHours,
             double occupiedHours) {
 
@@ -21,7 +22,8 @@ public class WasteDetector {
         }
 
         double totalWatts =
-                (lights * 20.0) + (fans * 60.0);
+                (lights * EnergyCalculator.LIGHT_WATTAGE)
+                + (fans * EnergyCalculator.FAN_WATTAGE);
 
         return (totalWatts * wastedHours) / 1000.0;
     }

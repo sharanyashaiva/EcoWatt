@@ -8,6 +8,8 @@ import java.net.URL;
 
 public class Dashboard extends JFrame {
 
+    private static final long serialVersionUID = 1L;
+
     private JTextField classroomField;
     private JTextField lightsField;
     private JTextField fansField;

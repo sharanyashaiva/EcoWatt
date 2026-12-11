@@ -8,6 +8,8 @@ import java.sql.*;
 
 public class HistoryFrame extends JFrame {
 
+    private static final long serialVersionUID = 1L;
+
     private DefaultTableModel model;
 
     public HistoryFrame() {

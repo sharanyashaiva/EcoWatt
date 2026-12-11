@@ -7,15 +7,15 @@ import java.awt.*;
 
 public class AnalyticsFrame extends JFrame {
 
+    private static final long serialVersionUID = 1L;
+
     private final double energy;
     private final double waste;
-    private final String classroom;
 
     public AnalyticsFrame(String classroom,
                           double energy,
                           double waste) {
 
-        this.classroom = classroom;
         this.energy = energy;
         this.waste = Math.min(Math.max(waste, 0), energy);
 
@@ -70,6 +70,8 @@ public class AnalyticsFrame extends JFrame {
 
     // BAR CHART
     class BarChartPanel extends JPanel {
+
+        private static final long serialVersionUID = 1L;
 
         BarChartPanel() {
             setBackground(Color.WHITE);
@@ -156,6 +158,8 @@ public class AnalyticsFrame extends JFrame {
 
     // DOUGHNUT CHART
     class DonutChartPanel extends JPanel {
+
+        private static final long serialVersionUID = 1L;
 
         DonutChartPanel() {
             setBackground(Color.WHITE);
