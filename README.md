@@ -1,4 +1,4 @@
-⚡ EcoWatt – Smart Electricity Waste Detection System
+# EcoWatt – Smart Electricity Waste Detection System
 
 A Java-based desktop application developed to estimate classroom electricity consumption, identify unnecessary energy usage and calculate potential electricity savings.
 
@@ -175,7 +175,6 @@ The application uses manually entered classroom and appliance information to per
 ## Project Repository
 
 **GitHub:** [EcoWatt – Smart Electricity Waste Detection System](https://github.com/sharanyashaiva/EcoWatt)
-
 
 
 *Developed as an academic project to encourage efficient electricity usage and awareness of energy conservation.*
